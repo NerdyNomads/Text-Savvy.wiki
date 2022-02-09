@@ -1,6 +1,3 @@
-
-***
-
 # Sprint 1
 | Date | Start Time | Total Minutes | 
 | ----------- | ----------- | ----------- | 
