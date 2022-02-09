@@ -4,7 +4,7 @@
 # Sprint 1
 | Date | Start Time | Total Minutes | 
 | ----------- | ----------- | ----------- | 
-| [January 28, 2022](#Meeting1) | 14:00 | 30 mins  |
+| [January 28, 2022](#Jan-28) | 14:00 | 30 mins  |
 | [February 1, 2022](https://www.example.com) | 14:00 | 120 mins |
 | [February 7, 2022](https://www.example.com) | 14:00 | 60 mins |
 | [February 8, 2022](https://www.example.com)| 14:30 | 45 mins |
