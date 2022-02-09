@@ -18,21 +18,18 @@ All group members were in attendance.
 - Shared brainstormed ideas and experiences with software development
 - Set up GitHub Repository
 
-### February 1, 2022
-### <a name="feb-1">January 28, 2022</a>
+### <a name="feb-1">February 1, 2022</a>
 - Finalized our project idea: Travel Planner
 - Created user stories as issues
 - Came up with a team name: Nerdy Nomads
 - Created a Project Board to track our tasks
 - Initialized our `README.md`
 
-### February 7, 2022
-### <a name="feb-7">January 28, 2022</a>
+### <a name="feb-7">February 7, 2022</a>
 - Shared new brainstormed ideas to replace our old project idea
 - Ordered new ideas from favourite to least favourite
 
-### February 8, 2022
-### <a name="feb-8">January 28, 2022</a>
+### <a name="feb-8">February 8, 2022</a>
 - Finalized the new project idea:  Clipboard / Text saver project.
 - Came up with 3 main features for the project
 
