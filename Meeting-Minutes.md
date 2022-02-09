@@ -13,7 +13,7 @@
 All group members were in attendance.
 
 ## Meeting Notes:
-### <a name="Meeting1">January 28, 2022</a>
+### <a name="Jan-28">January 28, 2022</a>
 - Introduction of each group member
 - Shared brainstormed ideas and experiences with software development
 - Set up GitHub Repository
