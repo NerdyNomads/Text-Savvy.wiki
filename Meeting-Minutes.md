@@ -1,19 +1,19 @@
-
+### 
 ***
 
 # Sprint 1
 | Date | Start Time | Total Minutes | 
 | ----------- | ----------- | ----------- | 
-| [January 28, 2022](#jan-test) | 14:00 | 30 mins  |
-| [February 1, 2022](https://www.example.com) | 14:00 | 120 mins |
-| [February 7, 2022](https://www.example.com) | 14:00 | 60 mins |
-| [February 8, 2022](https://www.example.com)| 14:30 | 45 mins |
-| [February 9, 2022](https://www.example.com)| 15:00 | TBA |
+| [[January 28, 2022|jan-test]]  | 14:00 | 30 mins  |
+| February 1, 2022 | 14:00 | 120 mins |
+| February 7, 2022 | 14:00 | 60 mins |
+| February 8, 2022 | 14:30 | 45 mins |
+| February 9, 2022 | 15:00 | TBA |
 
 All group members were in attendance.
 
 ## Meeting Notes:
-### January 28, 2022 {#jan-test}
+### [[jan-test]]
 - Introduction of each group member
 - Shared brainstormed ideas and experiences with software development
 - Set up GitHub Repository
