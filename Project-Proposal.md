@@ -14,12 +14,12 @@
 * Emmanuel Valete
 
 # Text Savvy
-Text Savvy is a web application with a browser extension that allows users to save important blocks of text in a centralized workspace where they can easily access, categorize and share their saved text with other users!
 
 ## Vision
-Our goal is to help different types of users, such as academics, book enthusiasts, journalists, and anyone else who wants to store their text on-the-go and give them the ability to organize and share the information they acquire from different websites. To know more about our potential stakeholders, see Stakeholders section below. 
+Text Savvy is a web application with a browser extension that allows users to save important blocks of text in a centralized workspace where they can easily access, categorize and share their saved text with other users!
 
 ## Summary
+Our goal is to help different types of users, such as academics, book enthusiasts, journalists, and anyone else who wants to store their text on-the-go and give them the ability to organize and share the information they acquire from different websites. To know more about our potential stakeholders, see Stakeholders section below. 
 
 ## Stakeholders
 #### Academics
