@@ -5,7 +5,9 @@
 | [February 1, 2022](#feb-1) | 14:00 | 120 mins |
 | [February 7, 2022](#feb-7) | 14:00 | 60 mins |
 | [February 8, 2022](#feb-8)| 14:30 | 45 mins |
-| [February 9, 2022](#feb-9)| 15:00 | TBA |
+| [February 9, 2022](#feb-9)| 15:00 | 60 mins |
+| [February 12, 2022](#feb-12)| 15:00 | 60 mins |
+| [February 13, 2022](#feb-13)| 20:00 | 30 mins |
 
 All group members were in attendance.
 
@@ -30,8 +32,14 @@ All group members were in attendance.
 - Finalized the new project idea:  Clipboard / Text saver project.
 - Came up with 3 main features for the project
 
+### <a name="feb-12">February 12, 2022</a>
+- Draft of Proposal
+- Came up with Project Titles
+- Polished up user stories
+- Thought of potential technologies
 
-
+### <a name="feb-13">February 13, 2022</a>
+- Finalized Project Proposal
 
 
 
