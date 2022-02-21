@@ -1,4 +1,4 @@
-# Sprint 1
+# <a name="sprint-1">Sprint 1</a>
 | Date | Start Time | Total Minutes | 
 | ----------- | ----------- | ----------- | 
 | [January 28, 2022](#jan-28) | 14:00 | 30 mins  |
@@ -41,5 +41,22 @@ All group members were in attendance.
 ### <a name="feb-13">February 13, 2022</a>
 - Finalized Project Proposal
 
+***
 
+# <a name="sprint-2">Sprint 2</a>
+| Date | Start Time | Total Minutes | 
+| ----------- | ----------- | ----------- | 
+| [Feb 21, 2022](#feb-21) | 3:30 | 30 mins  |
+
+All group members were in attendance.
+
+## Meeting Notes:
+### <a name="feb-21">February 21, 2022</a>
+- Team priorities
+   - Eman, Joshua, Marielle - Frontend
+   - Faith, Reymel - Backend
+- 3 features to work on first
+   - Account Creation
+   - Highlight and Save text
+   - Chrome Extension
 
