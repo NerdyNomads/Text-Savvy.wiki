@@ -1,6 +1,6 @@
-## ProjectName
+## Text Savvy
 
-ProjectName is a Chrome extension that allows you to save important blocks of text in a convenient spot where they can be easily accessed. 
+Text Savvy is a Chrome extension that allows you to save important blocks of text in a convenient spot where they can be easily accessed. 
 
 ## Team Members
 
