@@ -51,6 +51,9 @@ All group members were in attendance.
 | Date | Start Time | Total Minutes | 
 | ----------- | ----------- | ----------- | 
 | [Feb 21, 2022](#feb-21) | 3:30 | 30 mins  |
+| [Feb 23, 2022](#feb-23) | 12:00 | 90 mins  |
+| [Feb 24, 2022](#feb-24) | 1:00 | 180 mins  |
+| [Feb 25, 2022](#feb-25) | 12:00 | 120 mins  |
 
 All group members were in attendance.
 
@@ -63,4 +66,22 @@ All group members were in attendance.
    - Account Creation
    - Highlight and Save text
    - Chrome Extension
+
+### <a name="feb-23">February 23, 2022</a>
+- Shared completed tasks:
+  - Created mock up of web app screens
+  - Set up Auth0 (Account Creation/Login) and ESLint
+  - Set up Node.js, Express, and MongoDB
+  - Set up object schemas
+
+### <a name="feb-24">February 24, 2022</a>
+- Set up HTTP requests to work and connect to database
+- Created main screen of web application
+
+### <a name="feb-25">February 25, 2022</a>
+- Assigned new tasks:
+  - Set up Account and Text objects and endpoints to work with frontend
+  - Update main screen UI to include "add" and "delete" buttons
+- Reviewed chrome extension and solved merge conflicts
+ 
 
