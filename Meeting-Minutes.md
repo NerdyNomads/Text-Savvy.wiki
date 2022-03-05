@@ -54,6 +54,7 @@ All group members were in attendance.
 | [Feb 23, 2022](#feb-23) | 12:00 | 90 mins  |
 | [Feb 24, 2022](#feb-24) | 1:00 | 180 mins  |
 | [Feb 25, 2022](#feb-25) | 12:00 | 120 mins  |
+| [Mar 1, 2022](#mar-1) | 3:00 | 60 mins  |
 
 All group members were in attendance.
 
@@ -83,5 +84,13 @@ All group members were in attendance.
   - Set up Account and Text objects and endpoints to work with frontend
   - Update main screen UI to include "add" and "delete" buttons
 - Reviewed chrome extension and solved merge conflicts
- 
+
+### <a name="mar-1">March 1, 2022</a>
+ - Gathered and split up incomplete tasks to work on for the rest of the sprint
+   - Set up CI
+   - Write tests and Test Plan
+   - Complete UI for both site and extension
+   - Connect frontend and backend
+   
+
 
