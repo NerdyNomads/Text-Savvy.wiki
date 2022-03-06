@@ -55,6 +55,7 @@ All group members were in attendance.
 | [Feb 24, 2022](#feb-24) | 1:00 | 180 mins  |
 | [Feb 25, 2022](#feb-25) | 12:00 | 120 mins  |
 | [Mar 1, 2022](#mar-1) | 3:00 | 60 mins  |
+| [Mar 5, 2022](#mar-5) | 3:00 | 120 mins  |
 
 All group members were in attendance.
 
@@ -91,6 +92,9 @@ All group members were in attendance.
    - Write tests and Test Plan
    - Complete UI for both site and extension
    - Connect frontend and backend
-   
+ 
+### <a name="mar-5">March 5, 2022</a>
+- Completed link between the UI and the database
+- Decided to move focus on unit testing
 
 
