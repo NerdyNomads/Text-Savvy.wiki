@@ -12,6 +12,10 @@
 * As a user, I want to be able to trace back to the source of the text saved
 ![image](https://user-images.githubusercontent.com/66437477/157325550-20493c6b-976d-4184-b9c6-d7d52c980f6f.png)
 
+### [Highlight and Save Text](https://github.com/NerdyNomads/Text-Savvy/issues/25)
+* As a user, I want to be able to highlight text from a different site and save the text into a workspace.
+![image](https://user-images.githubusercontent.com/66437477/157327961-417d59d6-e91f-4a01-9981-5923a8c236fd.png)
+
 ### [Manually Add Text](https://github.com/NerdyNomads/Text-Savvy/issues/85)
 * As a user, I want to be able to manually add text to the database.
 ![image](https://user-images.githubusercontent.com/66437477/157326154-4d26ade7-2eb3-46f0-9fbb-c6b78533a101.png)
