@@ -1,10 +1,15 @@
 # Sprint 2
-### [Create an Account](https://github.com/NerdyNomads/Text-Savvy/issues/18)
 
+### [Create an Account](https://github.com/NerdyNomads/Text-Savvy/issues/18)
 * As a user, I want to be able to create an account so I can log in from any device.
 ![image](https://user-images.githubusercontent.com/66437477/157315405-3c485855-1115-4529-9f77-adb295711756.png)
 
 ### [Login to Account](https://github.com/NerdyNomads/Text-Savvy/issues/20)
 * As a user, I want to be able to login to my account to view my saved texts and workspaces.
 ![image](https://user-images.githubusercontent.com/66437477/157318531-61e5d424-c3d4-40d7-bce1-5e976b1d9f8c.png)
+
+### [Revisit page from saved text](https://github.com/NerdyNomads/Text-Savvy/issues/21)
+* As a user, I want to be able to trace back to the source of the text saved
+![image](https://user-images.githubusercontent.com/66437477/157325550-20493c6b-976d-4184-b9c6-d7d52c980f6f.png)
+
 
