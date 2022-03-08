@@ -28,7 +28,7 @@
 
 # Feature: [Highlight and Save Text](https://github.com/NerdyNomads/Text-Savvy/issues/87)
 
-## User Stories: [Revisit page from saved text](https://github.com/NerdyNomads/Text-Savvy/issues/21) #21
+## User Stories: [Revisit Page From Saved Text](https://github.com/NerdyNomads/Text-Savvy/issues/21) #21
 
 **Scenario**: As a user, I want to be able to trace back to the source of the text saved.
 * Given I’m in the role of a registered user
