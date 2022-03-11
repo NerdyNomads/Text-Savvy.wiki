@@ -1,0 +1,1 @@
+The Test Plan for Text Savvy is located [here](https://github.com/NerdyNomads/Text-Savvy/blob/develop/docs/TextSavvy_TestPlan.pdf).
