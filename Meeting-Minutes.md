@@ -1,6 +1,7 @@
 # Table of Contents
 * [Sprint 1](#sprint-1)
 * [Sprint 2](#sprint-2)
+* [Sprint 3](#sprint-3)
 
 # <a name="sprint-1">Sprint 1</a>
 | Date | Start Time | Total Minutes | 
@@ -97,4 +98,19 @@ All group members were in attendance.
 - Completed link between the UI and the database
 - Decided to move focus on unit testing
 
+***
+# <a name="sprint-3">Sprint 3</a>
+| Date | Start Time | Total Minutes | 
+| ----------- | ----------- | ----------- | 
+| [March 19, 2022](#mar-19) | 20:00 | 45 mins  |
+
+
+All group members were in attendance.
+
+## Meeting Notes:
+### <a name="mar-19">March 19, 2022</a>
+- Assigned new tasks:
+    - Set up Workspace end points to be able to switch between Workspaces on the frontend
+    - Update main screen UI to be able to add users to a Workspace
+    - Set up Docker to automatically generate and push a Docker image
 
