@@ -103,6 +103,7 @@ All group members were in attendance.
 | Date | Start Time | Total Minutes | 
 | ----------- | ----------- | ----------- | 
 | [March 19, 2022](#mar-19) | 20:00 | 45 mins  |
+| [March 22, 2022](#mar-22) | 15:00 | 45 mins  |
 
 
 All group members were in attendance.
@@ -113,4 +114,8 @@ All group members were in attendance.
     - Set up Workspace end points to be able to switch between Workspaces on the frontend
     - Update main screen UI to be able to add users to a Workspace
     - Set up Docker to automatically generate and push a Docker image
+
+## Meeting Notes:
+### <a name="mar-22">March 22, 2022</a>
+- Met up to distribute tasks/slides for the Technique Seminar
 
