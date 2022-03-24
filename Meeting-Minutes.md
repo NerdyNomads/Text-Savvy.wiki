@@ -115,7 +115,6 @@ All group members were in attendance.
     - Update main screen UI to be able to add users to a Workspace
     - Set up Docker to automatically generate and push a Docker image
 
-## Meeting Notes:
 ### <a name="mar-22">March 22, 2022</a>
 - Met up to distribute tasks/slides for the Technique Seminar
 
