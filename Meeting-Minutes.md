@@ -104,6 +104,7 @@ All group members were in attendance.
 | ----------- | ----------- | ----------- | 
 | [March 19, 2022](#mar-19) | 20:00 | 45 mins  |
 | [March 22, 2022](#mar-22) | 15:00 | 45 mins  |
+| [March 29, 2022](#mar-29) | 10:30 | 30 mins  |
 
 
 All group members were in attendance.
@@ -117,4 +118,7 @@ All group members were in attendance.
 
 ### <a name="mar-22">March 22, 2022</a>
 - Met up to distribute tasks/slides for the Technique Seminar
+
+### <a name="mar-22">March 29, 2022</a>
+- Meeting to update on current assigned tasks as well as plan out the rest of the sprint
 
