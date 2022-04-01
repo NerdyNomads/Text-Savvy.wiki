@@ -55,3 +55,26 @@
 * I navigate to a website with some text I am interested in saving later
 * I highlight the interesting text and right click
 * In the context menu that pops up, I hover my mouse over “Add to Workspace”, then select the workspace I would like to add the text to.
+
+# Feature: [Create and Manage Workspaces](https://github.com/NerdyNomads/Text-Savvy/issues/155)
+## User Stories: [Create workspaces](https://github.com/NerdyNomads/Text-Savvy/issues/24) #24
+
+**Scenario**: As a user, I  want to be able to create a new workspaces so that I can organize my saved texts.
+* Given I’m in the role of a registered user
+* I open the Text Savvy webpage
+* I can click on the Plus symbol next to the “My Workspaces” label.
+* When I type in the name of my new workspace in the new field that says “Enter Workspace Name”
+* And press enter
+* The new workspace will appear in the sidebar.
+
+# Feature: [Shareable Workspaces](https://github.com/NerdyNomads/Text-Savvy/issues/156)
+## User Stories: [Invite other users to a workspace](https://github.com/NerdyNomads/Text-Savvy/issues/19) #19
+* Given I’m in the role of a registered user
+* I open the Text Savvy Webpage
+* I hover my mouse over the workspace that I want to add another user to,
+* And click on the pencil button that appears beside the name of the workspace.
+* In the popup that appears,
+* I type in the email address of the user that I want to add to my workspace,
+* And click on the plus icon beside the email address field.
+* Then click the save button that appears in the bottom of the popup.
+
