@@ -68,7 +68,9 @@
 * The new workspace will appear in the sidebar.
 
 # Feature: [Shareable Workspaces](https://github.com/NerdyNomads/Text-Savvy/issues/156)
-## User Stories: [Invite other users to a workspace](https://github.com/NerdyNomads/Text-Savvy/issues/19) #19
+## User Stories: [Invite Other Users to a Workspace](https://github.com/NerdyNomads/Text-Savvy/issues/19) #19
+
+**Scenario**: As an owner of a workspace, I want to be able to invite other users to my workspace.
 * Given I’m in the role of a registered user
 * I open the Text Savvy Webpage
 * I hover my mouse over the workspace that I want to add another user to,
