@@ -1,9 +1,8 @@
 # Class Diagram
 ![](https://github.com/NerdyNomads/Text-Savvy/blob/develop/docs/Class%20Diagram.png)
 
-**Note:** As part of our target core features for this sprint, we only have handlers for Account and Text objects. All work for Workspace objects are to be done within the next few sprints.
-
 # User Story Diagrams
+
 ## Sprint 2
 
 ### [Create an Account](https://github.com/NerdyNomads/Text-Savvy/issues/18)
@@ -14,7 +13,7 @@
 * As a user, I want to be able to login to my account to view my saved texts and workspaces.  
 ![image](https://user-images.githubusercontent.com/66437477/157318531-61e5d424-c3d4-40d7-bce1-5e976b1d9f8c.png)
 
-### [Revisit page from saved text](https://github.com/NerdyNomads/Text-Savvy/issues/21)
+### [Revisit Page From Saved Text](https://github.com/NerdyNomads/Text-Savvy/issues/21)
 * As a user, I want to be able to trace back to the source of the text saved.  
 ![image](https://user-images.githubusercontent.com/66437477/157325550-20493c6b-976d-4184-b9c6-d7d52c980f6f.png)
 
@@ -26,5 +25,13 @@
 * As a user, I want to be able to highlight text from a different site and save the text into a workspace.  
 ![image](https://user-images.githubusercontent.com/66437477/157327961-417d59d6-e91f-4a01-9981-5923a8c236fd.png)
 
+## Sprint 3
 
+### [Create Workspaces](https://github.com/NerdyNomads/Text-Savvy/issues/24)
+* As a user, I want to be able to create a new workspace to organize my saved texts. <br>
+![image](https://user-images.githubusercontent.com/72952442/161402188-bc25d742-5bcd-4c26-9ca1-b74756d1edd2.png)
+
+### [Invite Other Users to a Workspace](https://github.com/NerdyNomads/Text-Savvy/issues/19)
+* As an owner of a workspace, I want to be able to invite other users to my workspace.
+![image](https://user-images.githubusercontent.com/72952442/161402156-789fb1b0-6647-4bfb-85dc-2b5bfaa686d1.png)
 
