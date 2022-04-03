@@ -31,7 +31,7 @@
 * As a user, I want to be able to create a new workspace to organize my saved texts. <br>
 ![image](https://user-images.githubusercontent.com/72952442/161402188-bc25d742-5bcd-4c26-9ca1-b74756d1edd2.png)
 
-### [Invite Other Users to a Workspace](https://github.com/NerdyNomads/Text-Savvy/issues/19)
-* As an owner of a workspace, I want to be able to invite other users to my workspace.
+### [Add Other Users to a Workspace](https://github.com/NerdyNomads/Text-Savvy/issues/19)
+* As an owner of a workspace, I want to be able to add other users to my workspace.
 ![image](https://user-images.githubusercontent.com/72952442/161402156-789fb1b0-6647-4bfb-85dc-2b5bfaa686d1.png)
 
