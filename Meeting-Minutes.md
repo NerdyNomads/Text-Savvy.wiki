@@ -105,6 +105,8 @@ All group members were in attendance.
 | [March 19, 2022](#mar-19) | 20:00 | 45 mins  |
 | [March 22, 2022](#mar-22) | 15:00 | 45 mins  |
 | [March 29, 2022](#mar-29) | 10:30 | 30 mins  |
+| [April 2, 2022](#apr-2) | 16:00 | 30 mins  |
+| [April 3, 2022](#apr-3) | 17:30 | 45 mins  |
 
 
 All group members were in attendance.
@@ -121,4 +123,12 @@ All group members were in attendance.
 
 ### <a name="mar-22">March 29, 2022</a>
 - Meeting to update on current assigned tasks as well as plan out the rest of the sprint
+
+### <a name="apr-2">April 2, 2022</a>
+- Updated on current assigned tasks
+- Reviewed what needs to be done to complete the sprint
+
+### <a name="apr-3">April 3, 2022</a>
+- Finalized assigned tasks for the sprint
+- Reviewed and closed any completed issues on GitHub
 
