@@ -106,7 +106,7 @@ All group members were in attendance.
 | [March 22, 2022](#mar-22) | 15:00 | 45 mins  |
 | [March 29, 2022](#mar-29) | 10:30 | 30 mins  |
 | [April 2, 2022](#apr-2) | 16:00 | 30 mins  |
-| [April 3, 2022](#apr-3) | 17:30 | 45 mins  |
+| [April 3, 2022](#apr-3) | 17:30 | 120 mins  |
 
 
 All group members were in attendance.
