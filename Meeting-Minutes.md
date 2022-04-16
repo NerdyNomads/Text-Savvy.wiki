@@ -139,7 +139,7 @@ All group members were in attendance.
 | ----------- | ----------- | ----------- | 
 | [April 11, 2022](#apr-11) | 16:00 | 30 mins  |
 | [April 14, 2022](#apr-14) | 16:00 | 120 mins  |
-| [April 17, 2022](#apr-17) | 00:00 | 0 mins  |
+| [April 17, 2022](#apr-17) | 00:00 | 30 mins  |
 
 
 All group members were in attendance.
@@ -157,4 +157,5 @@ All group members were in attendance.
     - Delegated presentation sections amongst members
 
 ### <a name="apr-17">April 17, 2022</a>
-- TBA
+- Quick updated with our individual task for sprint 4
+- Finalized  Sprint 4 tasks
