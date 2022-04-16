@@ -133,3 +133,28 @@ All group members were in attendance.
 - Finalized assigned tasks for the sprint
 - Reviewed and closed any completed issues on GitHub
 
+***
+# <a name="sprint-4">Sprint 4</a>
+| Date | Start Time | Total Minutes | 
+| ----------- | ----------- | ----------- | 
+| [April 11, 2022](#apr-11) | 16:00 | 30 mins  |
+| [April 14, 2022](#apr-14) | 16:00 | 120 mins  |
+| [April 17, 2022](#apr-17) | 00:00 | 0 mins  |
+
+
+All group members were in attendance.
+
+## Meeting Notes:
+### <a name="apr-11">April 11, 2022</a>
+- Assigned Tasks for Sprint 4:
+   - Went through the rubric and delegated tasks amongst teams members
+  
+### <a name="apr-14">April 14, 2022</a>
+- Updated each other of task (Security CI, Load Testing and additional tasks done)
+- Started working on the final presentation
+    - Figured out what we want to mention
+    - Structured the presentation
+    - Delegated presentation sections amongst members
+
+### <a name="apr-17">April 17, 2022</a>
+- TBA
