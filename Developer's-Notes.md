@@ -8,7 +8,7 @@
 
 ### Installation
 
-- For tutorials on how to run the project locally, check out both `README.md` for [`backend/`](/back-end/README.md) and [`frontend/`](/front-end/README.md).
+- For tutorials on how to run the project locally, check out both `README.md` for [`backend/`](https://github.com/NerdyNomads/Text-Savvy/tree/develop/back-end#text-savvy-server) and [`frontend/`](https://github.com/NerdyNomads/Text-Savvy/tree/develop/front-end#text-savvy-web-application-and-extension).
 
 ### Project Organization
 ```
