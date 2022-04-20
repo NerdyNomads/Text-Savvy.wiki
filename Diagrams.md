@@ -1,5 +1,6 @@
 # Class Diagram
 ![image](https://user-images.githubusercontent.com/72952442/161403141-952234a3-ef06-49b5-a5ba-ecc69327e419.png)
+![image](https://user-images.githubusercontent.com/44079021/164278281-8aaae7e3-47a8-46e0-b21a-dd39d9994bca.png)
 
 # User Story Diagrams
 
