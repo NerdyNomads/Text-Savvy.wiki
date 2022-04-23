@@ -52,11 +52,13 @@ Text-Savvy/
     - see the difference between Functional components and Class components [here](https://reactjs.org/docs/components-and-props.html).
 4. **Do not use inline styles:** 
     - Define your styling code to another file.
-5. **Use title case for components:** 
+5. **Use title case for components and model objects:** 
     - For example, `ThisIsATitleCase`.
 6. **Use Camel case for endpoint files**
-    - For example, `thisIsACamelCase
-7. **Use searchable names:**
+    - For example, `thisIsACamelCase`
+7. **Use dash formatting for CSS classes**
+    - For example, `this-is-a-css-class`
+8. **Use searchable names:**
 
    **Bad:**
    ```
