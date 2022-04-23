@@ -54,7 +54,9 @@ Text-Savvy/
     - Define your styling code to another file.
 5. **Use title case for components:** 
     - For example, `ThisIsATitleCase`.
-6. **Use searchable names:**
+6. **Use Camel case for endpoint files**
+    - For example, `thisIsACamelCase
+7. **Use searchable names:**
 
    **Bad:**
    ```
